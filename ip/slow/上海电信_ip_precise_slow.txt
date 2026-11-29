@@ -1,5 +1,5 @@
-# 20261128_1817_precise_slow
+# 20261129_1846_precise_slow
 # 服务器地址	速度
-cloud.sunrisecom.wang:8888	112.88 KB/s
-cloud.sunrisecom.wang:18888	107.75 KB/s
-yyf1991.top:9999	9.52 KB/s
+cloud.sunrisecom.wang:8888	218.90 KB/s
+cloud.sunrisecom.wang:18888	196.26 KB/s
+yyf1991.top:9999	40.89 KB/s

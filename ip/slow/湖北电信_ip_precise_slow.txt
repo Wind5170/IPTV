@@ -1,4 +1,3 @@
-# 20261128_1811_precise_slow
+# 20261129_1842_precise_slow
 # 服务器地址	速度
-wlei.myds.me:52057	45.28 KB/s
-qnapxuan.mycloudnas.com:10001	39.76 KB/s
+qnapxuan.mycloudnas.com:10001	21.85 KB/s
