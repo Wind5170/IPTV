@@ -1,3 +1,3 @@
-# 20261129_1843_precise
+# 20261130_2329_precise
 # 服务器地址	速度
-wanda01.e7q.com:18090	436.58 KB/s
+wanda01.e7q.com:18090	371.96 KB/s
