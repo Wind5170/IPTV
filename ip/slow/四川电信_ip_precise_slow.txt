@@ -1,12 +1,8 @@
-# 20261130_2334_precise_slow
+# 20261202_0759_precise_slow
 # 服务器地址	速度
-xmzj.f3322.net:8188	279.24 KB/s
-171.213.237.106:8188	233.23 KB/s
-171.213.204.41:4022	224.68 KB/s
-vpn.ydcb.top:40000	214.78 KB/s
-www.yanbingg.com:1888	209.84 KB/s
-hhska.3322.org:8096	185.09 KB/s
-pp.ydcb.top:40000	179.96 KB/s
-171.213.204.65:4022	173.33 KB/s
-www.yanbingg.com:18888	161.02 KB/s
-171.213.214.61:4022	80.68 KB/s
+hhska.3322.org:8096	217.36 KB/s
+pp.ydcb.top:40000	212.84 KB/s
+171.213.214.61:4022	142.58 KB/s
+171.213.237.106:8188	129.75 KB/s
+vpn.ydcb.top:40000	34.47 KB/s
+xmzj.f3322.net:8188	18.29 KB/s

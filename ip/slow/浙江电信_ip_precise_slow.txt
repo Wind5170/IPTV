@@ -1,0 +1,4 @@
+# 20261202_0801_precise_slow
+# 服务器地址	速度
+hzmaidu.com:8090	291.74 KB/s
+t.zjhuct.icu:8889	269.84 KB/s

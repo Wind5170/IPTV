@@ -1,4 +1,4 @@
-# 20261130_2334_precise
+# 20261202_0759_precise
 # 服务器地址	速度
-s.zssss.eu.org:888	394.96 KB/s
-ddns.55682750.xyz:18888	342.67 KB/s
+s.zssss.eu.org:888	407.90 KB/s
+ddns.55682750.xyz:18888	341.40 KB/s
