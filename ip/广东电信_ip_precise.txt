@@ -1,13 +1,7 @@
-# 20261202_0744_precise
+# 20261203_1223_precise
 # 服务器地址	速度
-113.104.185.243:7088	457.07 KB/s
-home.8v8.fun:4333	425.12 KB/s
-183.236.43.98:4111	417.12 KB/s
-svn.huase.ltd:8888	406.16 KB/s
-www.tyio.cc:8188	395.14 KB/s
-www.yahao.host:4022	391.09 KB/s
-liqn.mycloudnas.com:8188	369.45 KB/s
-nas.xxika.net:8188	352.35 KB/s
-www.hongzhijiaoyu.net:8188	350.29 KB/s
-vpn.jk960.cn:8686	331.40 KB/s
-113.101.245.114:9988	327.12 KB/s
+183.236.43.98:4111	409.63 KB/s
+line1.huase.ltd:8888	407.69 KB/s
+www.tyio.cc:8188	402.69 KB/s
+www.yahao.host:4022	380.63 KB/s
+nas.xxika.net:8188	351.24 KB/s

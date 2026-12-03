@@ -1,5 +1,9 @@
-# 20261202_0740_precise_slow
+# 20261203_1221_precise_slow
 # 服务器地址	速度
-www.fjxzl.top:23234	165.92 KB/s
-n2.192372.xyz:8888	103.61 KB/s
-unicom.swjms.com:4022	16.08 KB/s
+sphinger.f3322.net:11012	234.66 KB/s
+unicom.swjms.com:4022	155.32 KB/s
+www.fjxzl.top:23234	134.54 KB/s
+superpostmail.3322.org:1193	120.85 KB/s
+n2.192372.xyz:8888	119.93 KB/s
+www.xiongnas.top:8888	57.53 KB/s
+111.196.134.194:20000	33.08 KB/s

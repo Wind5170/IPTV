@@ -1,3 +1,3 @@
-# 20261202_0743_precise_slow
+# 20261203_1222_precise_slow
 # 服务器地址	速度
-www.wpfhome.cn:5555	94.87 KB/s
+www.wpfhome.cn:5555	237.77 KB/s

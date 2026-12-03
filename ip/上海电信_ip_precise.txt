@@ -1,5 +1,5 @@
-# 20261202_0757_precise
+# 20261203_1238_precise
 # 服务器地址	速度
-wsc2007123.myds.me:30100	408.38 KB/s
-rongrong.synology.me:14022	406.68 KB/s
-223.167.230.155:4022	400.83 KB/s
+rongrong.synology.me:14022	458.53 KB/s
+223.167.230.155:4022	397.86 KB/s
+wsc2007123.myds.me:30100	334.81 KB/s
