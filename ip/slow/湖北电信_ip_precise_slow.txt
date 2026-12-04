@@ -1,6 +1,5 @@
-# 20261203_1232_precise_slow
+# 20261204_1858_precise_slow
 # 服务器地址	速度
-m3u.fanhuahust.top:8188	293.90 KB/s
-wlei.myds.me:52057	29.11 KB/s
-qnapxuan.mycloudnas.com:10001	9.88 KB/s
-hiliu.myds.me:18088	9.78 KB/s
+hiliu.myds.me:18088	36.42 KB/s
+wlei.myds.me:52057	32.47 KB/s
+qnapxuan.mycloudnas.com:10001	13.95 KB/s

@@ -1,5 +1,0 @@
-# 20261203_1241_precise_slow
-# 服务器地址	速度
-rhfwily.synology.me:4022	296.10 KB/s
-zjhuct.icu:8889	280.21 KB/s
-www.slq888.cn:9999	155.34 KB/s
