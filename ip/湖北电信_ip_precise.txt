@@ -1,6 +1,5 @@
-# 20261204_1858_precise
+# 20261205_1850_precise
 # 服务器地址	速度
-m3u.fanhuahust.top:8188	573.65 KB/s
-www.661130.xyz:8188	516.62 KB/s
-59.174.162.72:4022	511.76 KB/s
-zhangkx717.cn:9999	444.17 KB/s
+m3u.fanhuahust.top:8188	559.48 KB/s
+www.661130.xyz:8188	557.06 KB/s
+zhangkx717.cn:9999	450.46 KB/s
