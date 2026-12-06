@@ -1,3 +1,4 @@
-# 20261205_1845_precise_slow
+# 20261206_1838_precise_slow
 # 服务器地址	速度
-2.wyb.cq.cn:8181	3.25 KB/s
+msen.site:8000	207.26 KB/s
+2.wyb.cq.cn:8181	16.53 KB/s
