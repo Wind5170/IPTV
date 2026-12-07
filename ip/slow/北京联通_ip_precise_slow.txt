@@ -1,3 +1,5 @@
-# 20261206_1837_precise_slow
+# 20261207_2342_precise_slow
 # 服务器地址	速度
-unicom.swjms.com:4022	109.06 KB/s
+111.196.134.194:20000	173.95 KB/s
+www.fjxzl.top:23234	138.19 KB/s
+unicom.swjms.com:4022	29.05 KB/s

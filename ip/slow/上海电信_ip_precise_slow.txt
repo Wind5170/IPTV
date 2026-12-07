@@ -1,3 +1,3 @@
-# 20261206_1849_precise_slow
+# 20261207_2355_precise_slow
 # 服务器地址	速度
-wsc2007123.myds.me:30100	114.83 KB/s
+wsc2007123.myds.me:30100	144.97 KB/s
