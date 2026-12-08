@@ -1,3 +1,4 @@
-# 20261207_2355_precise_slow
+# 20261208_2201_precise_slow
 # 服务器地址	速度
-wsc2007123.myds.me:30100	144.97 KB/s
+cloud.sunrisecom.wang:8888	38.29 KB/s
+cloud.sunrisecom.wang:18888	17.42 KB/s

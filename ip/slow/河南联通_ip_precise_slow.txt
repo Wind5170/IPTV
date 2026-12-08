@@ -1,3 +1,4 @@
-# 20261207_2349_precise_slow
+# 20261208_2154_precise_slow
 # 服务器地址	速度
-www.siyao.xin:4000	11.08 KB/s
+125.44.255.243:4001	284.17 KB/s
+www.siyao.xin:4000	17.63 KB/s

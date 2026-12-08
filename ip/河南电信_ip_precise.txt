@@ -1,4 +1,4 @@
-# 20261207_2347_precise
+# 20261208_2153_precise
 # 服务器地址	速度
-1.192.242.60:8188	565.82 KB/s
-server.juzhijian.com:8822	455.67 KB/s
+1.192.242.60:8188	456.35 KB/s
+server.juzhijian.com:8822	377.68 KB/s
