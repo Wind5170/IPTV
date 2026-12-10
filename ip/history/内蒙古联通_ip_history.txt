@@ -1,23 +1,23 @@
-# 20261208_2158_precise_history
+# 20261210_0050_precise_history
 # 服务器地址	状态	有效次数	无效次数
-1.26.26.36:9999	无效	0	216
-1.28.64.206:16666	无效	0	216
-110.18.153.7:17777	无效	0	201
+1.26.26.36:9999	无效	0	217
+1.28.64.206:16666	无效	0	217
+110.18.153.7:17777	无效	0	202
 110.18.154.75:17777	无效	0	12
-110.7.131.210:4022	无效	0	216
+110.7.131.210:4022	无效	0	217
 154.215.123.136:20231	无效	0	13
 58.18.98.250:20231	无效	0	12
-www.ikuai1.onetopcloud.com:16666	无效	0	204
-www.jellyfin.onetopcloud.com:17777	无效	0	204
-vpn.zhangzp.top:4022	无效	0	204
-dabaoerbao2021.myds.me:9999	无效	0	204
-www.nas.onetopcloud.com:17777	无效	0	204
-jenkins.ximen.fun:20231	无效	0	204
-pol.kuailaifan.com:20231	无效	0	204
-emby.zx-gs.top:20231	无效	0	204
-﻿# 2026/05/24 20:42	无效	0	204
+www.ikuai1.onetopcloud.com:16666	无效	0	205
+www.jellyfin.onetopcloud.com:17777	无效	0	205
+vpn.zhangzp.top:4022	无效	0	205
+dabaoerbao2021.myds.me:9999	无效	0	205
+www.nas.onetopcloud.com:17777	无效	0	205
+jenkins.ximen.fun:20231	无效	0	205
+pol.kuailaifan.com:20231	无效	0	205
+emby.zx-gs.top:20231	无效	0	205
+﻿# 2026/05/24 20:42	无效	0	205
 ssh.ximen.fun:20231	无效	0	2
 cocktailserver.ximen.fun:20231	无效	0	1
 kd.ximen.fun:20231	无效	0	1
 panel.ximen.fun:20231	无效	0	1
-a.zhangzp.top:4022	无效	0	13
+a.zhangzp.top:4022	无效	0	14

@@ -1,3 +1,4 @@
-# 20261208_2149_precise_slow
+# 20261210_0040_precise_slow
 # 服务器地址	速度
-unicom.swjms.com:4022	42.77 KB/s
+111.194.235.146:4022	291.30 KB/s
+unicom.swjms.com:4022	149.38 KB/s

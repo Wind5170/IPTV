@@ -1,5 +1,4 @@
-# 20261208_2154_precise
+# 20261210_0046_precise
 # 服务器地址	速度
-115.58.140.173:4000	485.06 KB/s
-www.flyju.top:8899	460.09 KB/s
-ik.iptv8.net:8888	446.04 KB/s
+www.flyju.top:8899	504.86 KB/s
+ik.iptv8.net:8888	410.77 KB/s

@@ -1,4 +1,5 @@
-# 20261208_2156_precise_slow
+# 20261210_0048_precise_slow
 # 服务器地址	速度
-hiliu.myds.me:18088	237.61 KB/s
-qnapxuan.mycloudnas.com:10001	29.08 KB/s
+hiliu.myds.me:18088	45.25 KB/s
+qnapxuan.mycloudnas.com:10001	25.08 KB/s
+wlei.myds.me:52057	18.08 KB/s
