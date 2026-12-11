@@ -1,3 +1,0 @@
-# 20261210_0053_precise_slow
-# 服务器地址	速度
-t.zjhuct.icu:8889	102.42 KB/s

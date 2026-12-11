@@ -1,7 +1,8 @@
-# 20261210_0052_precise
+# 20261211_0321_precise
 # 服务器地址	速度
-shenhua.asuscomm.com:8888	702.16 KB/s
-yyf1991.top:9999	610.74 KB/s
-223.167.230.155:4022	513.64 KB/s
-180.165.20.189:4022	461.13 KB/s
-rongrong.synology.me:14022	306.70 KB/s
+shenhua.asuscomm.com:8888	583.68 KB/s
+rongrong.synology.me:14022	582.67 KB/s
+wsc2007123.myds.me:30100	554.34 KB/s
+yyf1991.top:9999	471.99 KB/s
+180.165.20.189:4022	394.92 KB/s
+223.167.230.155:4022	301.29 KB/s
