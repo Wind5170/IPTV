@@ -1,3 +1,4 @@
-# 20261211_0309_precise
+# 20261212_0309_precise
 # 服务器地址	速度
-www.wpfhome.cn:5555	470.78 KB/s
+www.wpfhome.cn:5555	409.99 KB/s
+msen.site:8000	395.47 KB/s

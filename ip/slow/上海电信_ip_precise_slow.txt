@@ -1,0 +1,5 @@
+# 20261212_0321_precise_slow
+# 服务器地址	速度
+rongrong.synology.me:14022	281.84 KB/s
+shenhua.asuscomm.com:8888	234.27 KB/s
+wsc2007123.myds.me:30100	15.72 KB/s
