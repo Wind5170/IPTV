@@ -1,5 +1,4 @@
-# 20261212_0314_precise
+# 20261213_0200_precise
 # 服务器地址	速度
-nnu.qzz.io:4000	421.51 KB/s
-www.flyju.top:8899	420.10 KB/s
-ik.iptv8.net:8888	401.36 KB/s
+nnu.qzz.io:4000	461.36 KB/s
+www.flyju.top:8899	456.37 KB/s
