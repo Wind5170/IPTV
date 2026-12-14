@@ -1,17 +1,21 @@
-# 20261213_0152_precise
+# 20261214_0139_precise
 # 服务器地址	速度
-114.254.36.150:8888	522.87 KB/s
-nas.alber2025.top:8188	484.69 KB/s
-rt.tunan.tech:7070	466.02 KB/s
-rt.096096.xyz:61612	453.02 KB/s
-114.254.39.164:18888	450.80 KB/s
-home.zgnc.fun:8821	444.57 KB/s
-www.49156116.xyz:23234	442.47 KB/s
-happy2015.synology.me:4000	442.41 KB/s
-sphinger.f3322.net:11012	429.79 KB/s
-www.photoby.us:28012	429.28 KB/s
-triq.cc:8012	426.73 KB/s
-superpostmail.3322.org:1193	423.67 KB/s
-www.irisxxd.cn:8000	400.89 KB/s
-www.irisxxd.cn:8888	398.90 KB/s
-www.fjxzl.top:23234	385.28 KB/s
+114.254.36.150:8888	513.65 KB/s
+nas.alber2025.top:8188	507.14 KB/s
+www.fjxzl.top:23234	469.34 KB/s
+home.zgnc.fun:8821	468.20 KB/s
+114.254.39.164:18888	466.65 KB/s
+sphinger.f3322.net:11012	459.58 KB/s
+rt.tunan.tech:7070	457.43 KB/s
+happy2015.synology.me:4000	455.96 KB/s
+123.118.61.80:8686	448.23 KB/s
+www.photoby.us:28012	442.64 KB/s
+superpostmail.3322.org:1193	438.49 KB/s
+www.49156116.xyz:23234	436.11 KB/s
+triq.cc:8012	427.69 KB/s
+111.196.134.194:20000	425.85 KB/s
+rt.096096.xyz:61612	421.61 KB/s
+www.irisxxd.cn:8888	416.59 KB/s
+www.irisxxd.cn:8000	412.70 KB/s
+114.254.39.178:8888	349.84 KB/s
+111.194.235.146:4022	301.51 KB/s

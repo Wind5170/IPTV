@@ -1,5 +1,6 @@
-# 20261213_0208_precise_slow
+# 20261214_0154_precise_slow
 # 服务器地址	速度
-yyf1991.top:9999	286.72 KB/s
-cloud.sunrisecom.wang:18888	225.69 KB/s
-wsc2007123.myds.me:30100	14.91 KB/s
+rongrong.synology.me:14022	271.48 KB/s
+cloud.sunrisecom.wang:18888	47.13 KB/s
+cloud.sunrisecom.wang:8888	25.14 KB/s
+wsc2007123.myds.me:30100	12.78 KB/s
