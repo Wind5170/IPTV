@@ -1,7 +1,6 @@
-# 20261214_0148_precise_slow
+# 20261215_0735_precise_slow
 # 服务器地址	速度
-59.174.161.9:4022	290.18 KB/s
-zhangkx717.cn:9999	279.50 KB/s
-qnapxuan.mycloudnas.com:10001	48.13 KB/s
-wlei.myds.me:52057	35.83 KB/s
-hiliu.myds.me:18088	35.11 KB/s
+hiliu.myds.me:18088	275.97 KB/s
+59.174.161.9:4022	242.56 KB/s
+58.48.104.57:4022	117.96 KB/s
+qnapxuan.mycloudnas.com:10001	31.43 KB/s
