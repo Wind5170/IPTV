@@ -1,4 +1,3 @@
-# 20261215_0723_precise_slow
+# 20261216_0441_precise_slow
 # 服务器地址	速度
-nicolethree.top:8188	138.16 KB/s
-www.191919.xyz:8888	14.75 KB/s
+nicolethree.top:8188	10.86 KB/s

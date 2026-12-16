@@ -1,7 +1,4 @@
-# 20261215_0740_precise_slow
+# 20261216_0456_precise_slow
 # 服务器地址	速度
-180.165.20.189:4022	285.41 KB/s
-shenhua.asuscomm.com:8888	279.97 KB/s
-yyf1991.top:9999	246.56 KB/s
-cloud.sunrisecom.wang:18888	211.65 KB/s
-rongrong.synology.me:14022	121.26 KB/s
+rongrong.synology.me:14022	293.83 KB/s
+wsc2007123.myds.me:30100	60.71 KB/s
