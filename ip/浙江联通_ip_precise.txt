@@ -1,3 +1,3 @@
-# 20261216_2006_precise
+# 20261217_1642_precise
 # 服务器地址	速度
-z2m.eversouthhangzhou.com.cn:8188	439.65 KB/s
+z2m.eversouthhangzhou.com.cn:8188	581.18 KB/s
