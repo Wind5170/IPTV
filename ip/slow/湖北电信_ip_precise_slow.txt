@@ -1,6 +1,10 @@
-# 20261217_1631_precise_slow
+# 20261218_1621_precise_slow
 # 服务器地址	速度
-59.174.161.9:4022	280.71 KB/s
-qnapxuan.mycloudnas.com:10001	251.71 KB/s
-219.139.230.37:8989	165.00 KB/s
-wlei.myds.me:52057	6.09 KB/s
+221.232.103.122:9999	288.78 KB/s
+www.661130.xyz:8188	285.79 KB/s
+219.139.230.37:8989	173.14 KB/s
+m3u.fanhuahust.top:8188	104.32 KB/s
+59.174.161.9:4022	98.61 KB/s
+59.173.123.164:8001	43.22 KB/s
+qnapxuan.mycloudnas.com:10001	17.75 KB/s
+wlei.myds.me:52057	7.59 KB/s

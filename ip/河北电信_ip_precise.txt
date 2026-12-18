@@ -1,6 +1,4 @@
-# 20261217_1625_precise
+# 20261218_1616_precise
 # 服务器地址	速度
-106.8.17.2:14258	501.10 KB/s
-111.227.194.2:4022	492.79 KB/s
-emby.xlangnan.cn:8189	454.32 KB/s
-lghome.haitun99.com:4022	449.23 KB/s
+106.8.17.2:14258	374.02 KB/s
+emby.xlangnan.cn:8189	358.63 KB/s

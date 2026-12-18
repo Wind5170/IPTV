@@ -1,6 +1,5 @@
-# 20261217_1627_precise
+# 20261218_1619_precise
 # 服务器地址	速度
-42.228.34.64:8190	579.19 KB/s
-nnu.qzz.io:4000	558.06 KB/s
-www.siyao.xin:4000	522.01 KB/s
-www.flyju.top:8899	519.43 KB/s
+nnu.qzz.io:4000	427.22 KB/s
+www.flyju.top:8899	411.28 KB/s
+123.4.197.71:7000	361.35 KB/s
