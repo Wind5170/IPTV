@@ -1,3 +1,5 @@
-# 20261218_1608_precise_slow
+# 20261219_1528_precise_slow
 # 服务器地址	速度
-happy2015.synology.me:4000	296.65 KB/s
+111.193.235.205:9999	255.39 KB/s
+superpostmail.3322.org:1193	210.74 KB/s
+sphinger.f3322.net:11012	164.20 KB/s
