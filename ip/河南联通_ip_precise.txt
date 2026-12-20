@@ -1,7 +1,6 @@
-# 20261219_1539_precise
+# 20261220_1543_precise
 # 服务器地址	速度
-nnu.qzz.io:4000	480.02 KB/s
-www.flyju.top:8899	412.53 KB/s
-ik.iptv8.net:8888	401.40 KB/s
-www.siyao.xin:4000	385.40 KB/s
-123.4.197.71:7000	382.61 KB/s
+115.58.142.108:4000	526.56 KB/s
+www.flyju.top:8899	492.34 KB/s
+nnu.qzz.io:4000	490.61 KB/s
+www.siyao.xin:4000	467.03 KB/s
