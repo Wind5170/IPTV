@@ -1,3 +1,4 @@
-# 20261220_1543_precise_slow
+# 20261221_1950_precise_slow
 # 服务器地址	速度
-ik.iptv8.net:8888	35.41 KB/s
+ik.iptv8.net:8888	184.50 KB/s
+www.siyao.xin:4000	110.35 KB/s

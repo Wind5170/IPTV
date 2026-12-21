@@ -1,8 +1,8 @@
-# 20261220_1551_precise
+# 20261221_1958_precise
 # 服务器地址	速度
-180.154.73.187:58888	582.94 KB/s
-yyf1991.top:9999	537.32 KB/s
-www.rogerxlj.top:9998	495.03 KB/s
-shenhua.asuscomm.com:8888	397.79 KB/s
-wsc2007123.myds.me:30100	366.21 KB/s
-rongrong.synology.me:14022	331.23 KB/s
+shenhua.asuscomm.com:8888	551.75 KB/s
+wsc2007123.myds.me:30100	492.92 KB/s
+www.rogerxlj.top:9998	466.82 KB/s
+180.165.51.187:4022	461.75 KB/s
+180.154.73.87:58888	435.26 KB/s
+yyf1991.top:9999	363.07 KB/s
