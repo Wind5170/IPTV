@@ -1,3 +1,4 @@
-# 20261221_1952_precise_slow
+# 20261222_1736_precise_slow
 # 服务器地址	速度
-www.zlizi.cn:4023	159.42 KB/s
+118.248.155.235:8889	210.10 KB/s
+www.zlizi.cn:4023	170.99 KB/s

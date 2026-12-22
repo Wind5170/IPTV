@@ -1,11 +1,7 @@
-# 20261221_1947_precise
+# 20261222_1729_precise
 # 服务器地址	速度
-113.101.245.219:9988	483.29 KB/s
-14.154.179.162:4022	478.27 KB/s
-home.8v8.fun:4333	468.19 KB/s
-183.236.43.98:4111	465.98 KB/s
-www.tyio.cc:8188	442.10 KB/s
-www.hongzhijiaoyu.net:8188	415.32 KB/s
-yanshifen.top:8889	398.51 KB/s
-vpn.jk960.cn:8686	390.05 KB/s
-nas.xxika.net:8188	362.94 KB/s
+14.154.179.162:4022	516.87 KB/s
+14.154.193.236:8188	474.21 KB/s
+home.8v8.fun:4333	458.40 KB/s
+yanshifen.top:8889	451.89 KB/s
+vpn.jk960.cn:8686	385.95 KB/s
