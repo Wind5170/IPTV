@@ -1,4 +1,4 @@
-# 20261224_1708_precise_slow
+# 20261225_1710_precise_slow
 # 服务器地址	速度
-sphinger.f3322.net:11012	141.07 KB/s
-unicom.swjms.com:4022	27.13 KB/s
+sphinger.f3322.net:11012	209.94 KB/s
+unicom.swjms.com:4022	20.74 KB/s
