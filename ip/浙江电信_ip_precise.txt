@@ -1,9 +1,9 @@
-# 20261226_1626_precise
+# 20261227_1708_precise
 # 服务器地址	速度
-122.246.147.202:8188	462.94 KB/s
-rhfwily.synology.me:4022	455.08 KB/s
-zjhuct.icu:8889	454.06 KB/s
-www.slq888.cn:9999	448.35 KB/s
-zjhuct.synology.me:8889	431.11 KB/s
-zjhuct.synology.me:8881	359.24 KB/s
-60.183.107.147:8000	325.35 KB/s
+zjhuct.synology.me:8881	411.56 KB/s
+60.183.107.147:8000	409.33 KB/s
+zjhuct.icu:8889	402.85 KB/s
+rhfwily.synology.me:4022	402.59 KB/s
+hzmaidu.com:8090	314.23 KB/s
+www.slq888.cn:9999	307.45 KB/s
+zjhuct.synology.me:8889	301.48 KB/s

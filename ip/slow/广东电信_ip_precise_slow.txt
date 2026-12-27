@@ -1,4 +1,5 @@
-# 20261226_1608_precise_slow
+# 20261227_1652_precise_slow
 # 服务器地址	速度
-nas.xxika.net:8188	259.20 KB/s
-www.tyio.cc:8188	25.40 KB/s
+ru.881488.xyz:4022	289.88 KB/s
+nas.xxika.net:8188	137.07 KB/s
+www.yahao.host:4022	127.32 KB/s

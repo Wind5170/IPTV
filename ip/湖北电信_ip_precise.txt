@@ -1,8 +1,8 @@
-# 20261226_1617_precise
+# 20261227_1659_precise
 # 服务器地址	速度
-m3u.fanhuahust.top:8188	463.50 KB/s
-wlei.myds.me:52057	461.38 KB/s
-zhangkx717.cn:9999	442.64 KB/s
-www.661130.xyz:8188	439.46 KB/s
-171.83.41.65:4022	433.36 KB/s
-219.139.230.37:8989	300.47 KB/s
+www.661130.xyz:8188	430.94 KB/s
+m3u.fanhuahust.top:8188	412.91 KB/s
+171.83.41.65:4022	389.77 KB/s
+zhangkx717.cn:9999	387.24 KB/s
+cqknas.myqnapcloud.com:8808	385.67 KB/s
+59.174.163.75:4022	379.56 KB/s
