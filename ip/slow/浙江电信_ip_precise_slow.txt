@@ -1,0 +1,3 @@
+# 20261228_2056_precise_slow
+# 服务器地址	速度
+zjhuct.synology.me:8889	201.51 KB/s
