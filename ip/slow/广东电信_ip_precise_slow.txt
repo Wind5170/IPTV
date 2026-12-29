@@ -1,6 +1,0 @@
-# 20261228_2043_precise_slow
-# 服务器地址	速度
-nas.xxika.net:8188	258.46 KB/s
-liqn.mycloudnas.com:8188	167.81 KB/s
-www.yahao.host:4022	43.22 KB/s
-www.tyio.cc:8188	37.99 KB/s
