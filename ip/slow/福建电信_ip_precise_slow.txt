@@ -1,3 +1,0 @@
-# 20261229_1747_precise_slow
-# 服务器地址	速度
-woc.iiiya.cn:18888	83.35 KB/s

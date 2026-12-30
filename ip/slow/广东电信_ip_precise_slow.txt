@@ -1,0 +1,3 @@
+# 20261230_1732_precise_slow
+# 服务器地址	速度
+liqn.mycloudnas.com:8188	192.98 KB/s

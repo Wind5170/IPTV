@@ -1,6 +1,5 @@
-# 20261229_1747_precise_slow
+# 20261230_1730_precise_slow
 # 服务器地址	速度
-111.194.236.76:4022	241.93 KB/s
-sphinger.f3322.net:11012	240.40 KB/s
-unicom.swjms.com:4022	206.36 KB/s
-superpostmail.3322.org:1193	202.99 KB/s
+111.194.233.29:4022	275.59 KB/s
+124.64.223.62:8686	191.12 KB/s
+unicom.swjms.com:4022	75.14 KB/s
