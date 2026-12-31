@@ -1,5 +1,8 @@
-# 20261230_1730_precise_slow
+# 20261231_1745_precise_slow
 # 服务器地址	速度
-111.194.233.29:4022	275.59 KB/s
-124.64.223.62:8686	191.12 KB/s
-unicom.swjms.com:4022	75.14 KB/s
+www.irisxxd.cn:8888	296.73 KB/s
+www.irisxxd.cn:8000	291.95 KB/s
+111.194.233.29:4022	215.76 KB/s
+124.64.223.62:8686	198.90 KB/s
+sphinger.f3322.net:11012	140.34 KB/s
+unicom.swjms.com:4022	86.97 KB/s

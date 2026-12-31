@@ -1,8 +1,6 @@
-# 20261230_1742_precise_slow
+# 20261231_1802_precise_slow
 # 服务器地址	速度
-180.165.58.191:4022	270.54 KB/s
-cloud.sunrisecom.wang:18888	244.11 KB/s
-cloud.sunrisecom.wang:8888	206.85 KB/s
-180.154.73.187:58888	86.41 KB/s
-180.165.56.206:4022	69.51 KB/s
-180.165.22.192:4022	32.08 KB/s
+180.165.56.206:4022	152.53 KB/s
+wsc2007123.myds.me:30100	137.94 KB/s
+cloud.sunrisecom.wang:18888	59.46 KB/s
+cloud.sunrisecom.wang:8888	53.86 KB/s
