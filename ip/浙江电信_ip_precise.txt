@@ -1,11 +1,10 @@
-# 20261231_1805_precise
+# 20270101_1818_precise
 # 服务器地址	速度
-122.246.147.15:8188	463.63 KB/s
-60.163.19.158:8188	439.65 KB/s
-zjhuct.synology.me:8889	435.21 KB/s
-zjhuct.synology.me:8881	423.25 KB/s
-rhfwily.synology.me:4022	422.65 KB/s
-hzmaidu.com:8090	409.24 KB/s
-t.zjhuct.icu:8889	390.25 KB/s
-www.liangcl.top:8686	362.48 KB/s
-www.slq888.cn:9999	303.20 KB/s
+zjhuct.synology.me:8889	478.19 KB/s
+zjhuct.synology.me:8881	462.59 KB/s
+www.slq888.cn:9999	462.47 KB/s
+hzmaidu.com:8090	424.40 KB/s
+zjhuct.icu:8889	412.49 KB/s
+60.163.19.158:8188	366.45 KB/s
+122.246.147.95:8188	333.24 KB/s
+rhfwily.synology.me:4022	325.24 KB/s

@@ -1,22 +1,22 @@
-# 20261231_1753_precise_history
+# 20270101_1807_precise_history
 # 服务器地址	状态	有效次数	无效次数
 115.212.191.166:8188	无效	0	12
 117.159.7.203:4000	无效	0	12
-117.159.7.243:4000	无效	0	46
+117.159.7.243:4000	无效	0	47
 117.160.155.91:4011	无效	0	12
 39.164.125.177:55556	无效	0	12
 39.165.155.43:8188	无效	0	12
-zzczzj.eu.org:55556	无效	0	227
-www.yinbaodashuju.com:4000	无效	0	227
-crm.zzxingjie.com:4000	无效	0	227
-dpzh.zwd5168.cn:4011	无效	0	227
-fsywrt.cchui.fun:8188	无效	0	227
-fsy.cchui.fun:8188	无效	0	227
-www.28256.cc:55556	无效	0	227
-﻿# 2026/05/24 20:42	无效	0	227
-tv.zwd5168.cn:4011	无效	0	194
-tc.zwd5168.cn:4011	无效	0	192
-api.zwd5168.cn:4011	无效	0	192
+zzczzj.eu.org:55556	无效	0	228
+www.yinbaodashuju.com:4000	无效	0	228
+crm.zzxingjie.com:4000	无效	0	228
+dpzh.zwd5168.cn:4011	无效	0	228
+fsywrt.cchui.fun:8188	无效	0	228
+fsy.cchui.fun:8188	无效	0	228
+www.28256.cc:55556	无效	0	228
+﻿# 2026/05/24 20:42	无效	0	228
+tv.zwd5168.cn:4011	无效	0	195
+tc.zwd5168.cn:4011	无效	0	193
+api.zwd5168.cn:4011	无效	0	193
 ssssss.site:55556	无效	0	22
-nas2.zzxingjie.com:4000	无效	0	2
-nas6.zzxingjie.com:4000	无效	0	2
+nas2.zzxingjie.com:4000	无效	0	3
+nas6.zzxingjie.com:4000	无效	0	3
