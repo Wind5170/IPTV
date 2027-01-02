@@ -1,4 +1,4 @@
-# 20270101_1806_precise_slow
+# 20270102_1654_precise_slow
 # 服务器地址	速度
-1.193.63.138:8800	207.72 KB/s
-server.juzhijian.com:8822	70.25 KB/s
+cpanel.lwfz.fun:8800	282.43 KB/s
+server.juzhijian.com:8822	217.23 KB/s

@@ -1,6 +1,7 @@
-# 20270101_1809_precise_slow
+# 20270102_1657_precise_slow
 # 服务器地址	速度
-58.48.104.98:4022	162.69 KB/s
-59.174.161.172:4022	158.52 KB/s
-m3u.fanhuahust.top:8188	13.82 KB/s
-qnapxuan.mycloudnas.com:10001	8.26 KB/s
+58.48.104.98:4022	178.00 KB/s
+m3u.fanhuahust.top:8188	128.40 KB/s
+59.173.120.105:4022	127.46 KB/s
+qnapxuan.mycloudnas.com:10001	13.56 KB/s
+58.48.104.57:4022	12.17 KB/s

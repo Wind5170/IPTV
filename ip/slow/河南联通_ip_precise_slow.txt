@@ -1,5 +1,5 @@
-# 20270101_1807_precise_slow
+# 20270102_1656_precise_slow
 # 服务器地址	速度
-nnu.qzz.io:4000	268.32 KB/s
-ik.iptv8.net:8888	68.50 KB/s
-www.siyao.xin:4000	30.86 KB/s
+123.4.195.247:7000	237.10 KB/s
+ik.iptv8.net:8888	218.84 KB/s
+www.siyao.xin:4000	15.50 KB/s

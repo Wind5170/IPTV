@@ -1,0 +1,6 @@
+# 20270102_1652_precise_slow
+# 服务器地址	速度
+113.101.245.217:9988	245.76 KB/s
+14.154.189.93:8188	240.10 KB/s
+liqn.mycloudnas.com:8188	57.11 KB/s
+www.yahao.host:4022	22.02 KB/s
